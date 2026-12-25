@@ -6,42 +6,44 @@ An automatically maintained archive of my LeetCode solutions, synced automatical
 
 ## 📊 LeetCode Dashboard
 
-_Last synced: 2026-12-25 12:58 IST_
+_Last synced: 2026-12-25 14:05 IST_
 
 ### Overall Progress
 
 | Metric | Count |
 | --- | --- |
-| Unique problems solved | **24** |
-| Total submissions | 87 |
-| Accepted submissions | 44 |
-| Failed submissions | 43 |
+| Unique problems solved | **25** |
+| Total submissions | 90 |
+| Accepted submissions | 45 |
+| Failed submissions | 45 |
 
 ### Difficulty
 
 | Difficulty | Solved | % | |
 | --- | --- | --- | --- |
-| Easy | 21 | 87.5% | `██████████████████░░` |
-| Medium | 3 | 12.5% | `██░░░░░░░░░░░░░░░░░░` |
+| Easy | 21 | 84.0% | `█████████████████░░░` |
+| Medium | 4 | 16.0% | `███░░░░░░░░░░░░░░░░░` |
 | Hard | 0 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 
 ### Languages
 
 | Language | Solved | % |
 | --- | --- | --- |
-| C | 18 | 75.0% |
-| Python | 5 | 20.8% |
-| Bash | 1 | 4.2% |
+| C | 18 | 72.0% |
+| Python | 5 | 20.0% |
+| Python3 | 1 | 4.0% |
+| Bash | 1 | 4.0% |
 
 ### Streak
 
-🔥 **Current streak:** 1 day(s)  
+🔥 **Current streak:** 2 day(s)  
 🏆 **Longest streak:** 4 day(s)
 
 ### Recent Problems
 
 | Problem | Difficulty | Language | Status | Date |
 | --- | --- | --- | --- | --- |
+| [Reverse Integer](problems/0007-reverse-integer/) | Medium | Python3 | Accepted | Dec 25, 2026 |
 | [Bulb Switcher](problems/0319-bulb-switcher/) | Medium | Python | Accepted | Dec 24, 2026 |
 | [Find the Degree of Each Vertex](problems/3898-find-the-degree-of-each-vertex/) | Easy | Python | Accepted | Sep 20, 2026 |
 | [Tenth Line](problems/0195-tenth-line/) | Easy | Bash | Accepted | Sep 20, 2026 |
@@ -51,13 +53,12 @@ _Last synced: 2026-12-25 12:58 IST_
 | [Maximum Substrings With Distinct Start](problems/3760-maximum-substrings-with-distinct-start/) | Medium | C | Accepted | Sep 13, 2026 |
 | [Rotate Image](problems/0048-rotate-image/) | Medium | C | Accepted | Sep 12, 2026 |
 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C | Accepted | Sep 03, 2026 |
-| [Shuffle the Array](problems/1470-shuffle-the-array/) | Easy | C | Accepted | Sep 03, 2026 |
 
 ### Weekly / Monthly / Yearly Progress
 
-- This week: **1** unique problem(s) solved
-- This month: **1** unique problem(s) solved
-- This year: **24** unique problem(s) solved
+- This week: **2** unique problem(s) solved
+- This month: **2** unique problem(s) solved
+- This year: **25** unique problem(s) solved
 
 ### Monthly Activity
 
@@ -65,6 +66,6 @@ _Last synced: 2026-12-25 12:58 IST_
 
 ### Topics
 
-Array (11), Math (9), Hash Table (6), String (5), Linked List (3), Recursion (3), Two Pointers (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Trie (1), Stack (1)
+Array (11), Math (10), Hash Table (6), String (5), Linked List (3), Recursion (3), Two Pointers (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Trie (1), Stack (1)
 
 <!-- LC-SYNC:README-AUTO:END -->

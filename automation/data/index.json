@@ -1,5 +1,5 @@
 {
-  "last_synced_timestamp": 1798126581,
+  "last_synced_timestamp": 1798187617,
   "submissions": {
     "2106264835": {
       "lang": "python",
@@ -522,6 +522,24 @@
       "problem_slug": "bulb-switcher",
       "status": "Accepted",
       "timestamp": 1798126581
+    },
+    "2224439461": {
+      "lang": "python3",
+      "problem_slug": "reverse-integer",
+      "status": "Restrictions Failed",
+      "timestamp": 1798186981
+    },
+    "2224440532": {
+      "lang": "python3",
+      "problem_slug": "reverse-integer",
+      "status": "Restrictions Failed",
+      "timestamp": 1798187126
+    },
+    "2224444076": {
+      "lang": "python3",
+      "problem_slug": "reverse-integer",
+      "status": "Accepted",
+      "timestamp": 1798187617
     }
   }
 }

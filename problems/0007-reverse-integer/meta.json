@@ -1,0 +1,43 @@
+{
+  "content_fetched": true,
+  "content_markdown": "Given a signed 32-bit integer `x`, return `x`* with its digits reversed*. If reversing `x` causes the value to go outside the signed 32-bit integer range `[-2^31, 2^31 - 1]`, then return `0`.\n\n**Assume the environment does not allow you to store 64-bit integers (signed or unsigned).**\n\n \n\n**Example 1:**\n\n```\n\n**Input:** x = 123\n**Output:** 321\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** x = -123\n**Output:** -321\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** x = 120\n**Output:** 21\n\n```\n\n \n\n**Constraints:**\n\n- `-2^31 <= x <= 2^31 - 1`",
+  "content_unavailable_reason": null,
+  "difficulty": "Medium",
+  "last_synced_at": "2026-12-25T08:35:06.315684+00:00",
+  "number": "7",
+  "slug": "reverse-integer",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2224439461",
+      "lang": "python3",
+      "memory": "N/A",
+      "runtime": "N/A",
+      "status": "Restrictions Failed",
+      "timestamp": 1798186981
+    },
+    {
+      "code_saved": true,
+      "id": "2224440532",
+      "lang": "python3",
+      "memory": "N/A",
+      "runtime": "N/A",
+      "status": "Restrictions Failed",
+      "timestamp": 1798187126
+    },
+    {
+      "code_saved": true,
+      "id": "2224444076",
+      "lang": "python3",
+      "memory": "19.2 MB",
+      "runtime": "0 ms",
+      "status": "Accepted",
+      "timestamp": 1798187617
+    }
+  ],
+  "title": "Reverse Integer",
+  "topics": [
+    "Math"
+  ],
+  "url": "https://leetcode.com/problems/reverse-integer/"
+}
