@@ -1,5 +1,5 @@
 {
-  "last_synced_timestamp": 1788402742,
+  "last_synced_timestamp": 1798126581,
   "submissions": {
     "2106264835": {
       "lang": "python",
@@ -384,6 +384,144 @@
       "problem_slug": "remove-duplicates-from-sorted-array",
       "status": "Accepted",
       "timestamp": 1788402742
+    },
+    "2139604038": {
+      "lang": "c",
+      "problem_slug": "rotate-image",
+      "status": "Accepted",
+      "timestamp": 1789224231
+    },
+    "2140272467": {
+      "lang": "c",
+      "problem_slug": "maximum-substrings-with-distinct-start",
+      "status": "Accepted",
+      "timestamp": 1789276725
+    },
+    "2143871613": {
+      "lang": "c",
+      "problem_slug": "reverse-linked-list",
+      "status": "Runtime Error",
+      "timestamp": 1789576332
+    },
+    "2143872814": {
+      "lang": "c",
+      "problem_slug": "reverse-linked-list",
+      "status": "Accepted",
+      "timestamp": 1789576395
+    },
+    "2145816224": {
+      "lang": "c",
+      "problem_slug": "gcd-of-odd-and-even-sums",
+      "status": "Accepted",
+      "timestamp": 1789741477
+    },
+    "2147375038": {
+      "lang": "python",
+      "problem_slug": "gcd-of-odd-and-even-sums",
+      "status": "Accepted",
+      "timestamp": 1789884369
+    },
+    "2147390000": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885357
+    },
+    "2147390380": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885381
+    },
+    "2147390600": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885395
+    },
+    "2147393703": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885595
+    },
+    "2147393888": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885608
+    },
+    "2147394719": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885661
+    },
+    "2147395099": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885687
+    },
+    "2147395265": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885698
+    },
+    "2147395438": {
+      "lang": "python",
+      "problem_slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "status": "Accepted",
+      "timestamp": 1789885708
+    },
+    "2147396696": {
+      "lang": "bash",
+      "problem_slug": "tenth-line",
+      "status": "Accepted",
+      "timestamp": 1789885791
+    },
+    "2147396762": {
+      "lang": "bash",
+      "problem_slug": "tenth-line",
+      "status": "Accepted",
+      "timestamp": 1789885795
+    },
+    "2147396951": {
+      "lang": "bash",
+      "problem_slug": "tenth-line",
+      "status": "Accepted",
+      "timestamp": 1789885809
+    },
+    "2147397132": {
+      "lang": "bash",
+      "problem_slug": "tenth-line",
+      "status": "Accepted",
+      "timestamp": 1789885820
+    },
+    "2147399630": {
+      "lang": "python",
+      "problem_slug": "find-the-degree-of-each-vertex",
+      "status": "Accepted",
+      "timestamp": 1789885992
+    },
+    "2147400649": {
+      "lang": "python",
+      "problem_slug": "find-the-degree-of-each-vertex",
+      "status": "Accepted",
+      "timestamp": 1789886060
+    },
+    "2224056837": {
+      "lang": "python",
+      "problem_slug": "bulb-switcher",
+      "status": "Time Limit Exceeded",
+      "timestamp": 1798124430
+    },
+    "2224077458": {
+      "lang": "python",
+      "problem_slug": "bulb-switcher",
+      "status": "Accepted",
+      "timestamp": 1798126581
     }
   }
 }

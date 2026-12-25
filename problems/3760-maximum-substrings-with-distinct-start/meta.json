@@ -1,0 +1,26 @@
+{
+  "content_fetched": true,
+  "content_markdown": "You are given a string `s` consisting of lowercase English letters.\n\nReturn an integer denoting the **maximum** number of substrings you can split `s` into such that each **substring** starts with a **distinct** character (i.e., no two substrings start with the same character).\n\n \n\n**Example 1:**\n\n**Input:** s = \"abab\"\n\n**Output:** 2\n\n**Explanation:**\n\n- Split `\"abab\"` into `\"a\"` and `\"bab\"`.\n\n- Each substring starts with a distinct character i.e `'a'` and `'b'`. Thus, the answer is 2.\n\n**Example 2:**\n\n**Input:** s = \"abcd\"\n\n**Output:** 4\n\n**Explanation:**\n\n- Split `\"abcd\"` into `\"a\"`, `\"b\"`, `\"c\"`, and `\"d\"`.\n\n- Each substring starts with a distinct character. Thus, the answer is 4.\n\n**Example 3:**\n\n**Input:** s = \"aaaa\"\n\n**Output:** 1\n\n**Explanation:**\n\n- All characters in `\"aaaa\"` are `'a'`.\n\n- Only one substring can start with `'a'`. Thus, the answer is 1.\n\n \n\n**Constraints:**\n\n- `1 <= s.length <= 10^5`\n\n- `s` consists of lowercase English letters.",
+  "content_unavailable_reason": null,
+  "difficulty": "Medium",
+  "last_synced_at": "2026-12-25T07:28:19.717399+00:00",
+  "number": "3760",
+  "slug": "maximum-substrings-with-distinct-start",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2140272467",
+      "lang": "c",
+      "memory": "13.3 MB",
+      "runtime": "8 ms",
+      "status": "Accepted",
+      "timestamp": 1789276725
+    }
+  ],
+  "title": "Maximum Substrings With Distinct Start",
+  "topics": [
+    "Hash Table",
+    "String"
+  ],
+  "url": "https://leetcode.com/problems/maximum-substrings-with-distinct-start/"
+}

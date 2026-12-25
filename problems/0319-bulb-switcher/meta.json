@@ -1,0 +1,35 @@
+{
+  "content_fetched": true,
+  "content_markdown": "There are `n` bulbs that are initially off. You first turn on all the bulbs, then you turn off every second bulb.\n\nOn the third round, you toggle every third bulb (turning on if it's off or turning off if it's on). For the `i^th` round, you toggle every `i` bulb. For the `n^th` round, you only toggle the last bulb.\n\nReturn *the number of bulbs that are on after `n` rounds*.\n\n \n\n**Example 1:**\n\n*[image omitted — view on LeetCode]*\n\n```\n\n**Input:** n = 3\n**Output:** 1\n**Explanation:** At first, the three bulbs are [off, off, off].\nAfter the first round, the three bulbs are [on, on, on].\nAfter the second round, the three bulbs are [on, off, on].\nAfter the third round, the three bulbs are [on, off, off].\nSo you should return 1 because there is only one bulb is on.\n```\n\n**Example 2:**\n\n```\n\n**Input:** n = 0\n**Output:** 0\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** n = 1\n**Output:** 1\n\n```\n\n \n\n**Constraints:**\n\n- `0 <= n <= 10^9`",
+  "content_unavailable_reason": null,
+  "difficulty": "Medium",
+  "last_synced_at": "2026-12-25T07:28:53.975489+00:00",
+  "number": "319",
+  "slug": "bulb-switcher",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2224056837",
+      "lang": "python",
+      "memory": "N/A",
+      "runtime": "N/A",
+      "status": "Time Limit Exceeded",
+      "timestamp": 1798124430
+    },
+    {
+      "code_saved": true,
+      "id": "2224077458",
+      "lang": "python",
+      "memory": "12.2 MB",
+      "runtime": "1 ms",
+      "status": "Accepted",
+      "timestamp": 1798126581
+    }
+  ],
+  "title": "Bulb Switcher",
+  "topics": [
+    "Math",
+    "Brainteaser"
+  ],
+  "url": "https://leetcode.com/problems/bulb-switcher/"
+}

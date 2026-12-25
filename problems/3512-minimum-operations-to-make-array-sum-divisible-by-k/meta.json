@@ -1,0 +1,98 @@
+{
+  "content_fetched": true,
+  "content_markdown": "You are given an integer array `nums` and an integer `k`. You can perform the following operation any number of times:\n\n- Select an index `i` and replace `nums[i]` with `nums[i] - 1`.\n\nReturn the **minimum** number of operations required to make the sum of the array divisible by `k`.\n\n \n\n**Example 1:**\n\n**Input:** nums = [3,9,7], k = 5\n\n**Output:** 4\n\n**Explanation:**\n\n- Perform 4 operations on `nums[1] = 9`. Now, `nums = [3, 5, 7]`.\n\n- The sum is 15, which is divisible by 5.\n\n**Example 2:**\n\n**Input:** nums = [4,1,3], k = 4\n\n**Output:** 0\n\n**Explanation:**\n\n- The sum is 8, which is already divisible by 4. Hence, no operations are needed.\n\n**Example 3:**\n\n**Input:** nums = [3,2], k = 6\n\n**Output:** 5\n\n**Explanation:**\n\n- Perform 3 operations on `nums[0] = 3` and 2 operations on `nums[1] = 2`. Now, `nums = [0, 0]`.\n\n- The sum is 0, which is divisible by 6.\n\n \n\n**Constraints:**\n\n- `1 <= nums.length <= 1000`\n\n- `1 <= nums[i] <= 1000`\n\n- `1 <= k <= 100`",
+  "content_unavailable_reason": null,
+  "difficulty": "Easy",
+  "last_synced_at": "2026-12-25T07:28:40.679535+00:00",
+  "number": "3512",
+  "slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2147390000",
+      "lang": "python",
+      "memory": "12.7 MB",
+      "runtime": "0 ms",
+      "status": "Accepted",
+      "timestamp": 1789885357
+    },
+    {
+      "code_saved": true,
+      "id": "2147390380",
+      "lang": "python",
+      "memory": "12.6 MB",
+      "runtime": "1 ms",
+      "status": "Accepted",
+      "timestamp": 1789885381
+    },
+    {
+      "code_saved": true,
+      "id": "2147390600",
+      "lang": "python",
+      "memory": "12.5 MB",
+      "runtime": "0 ms",
+      "status": "Accepted",
+      "timestamp": 1789885395
+    },
+    {
+      "code_saved": true,
+      "id": "2147393703",
+      "lang": "python",
+      "memory": "12.4 MB",
+      "runtime": "0 ms",
+      "status": "Accepted",
+      "timestamp": 1789885595
+    },
+    {
+      "code_saved": true,
+      "id": "2147393888",
+      "lang": "python",
+      "memory": "12.5 MB",
+      "runtime": "9 ms",
+      "status": "Accepted",
+      "timestamp": 1789885608
+    },
+    {
+      "code_saved": true,
+      "id": "2147394719",
+      "lang": "python",
+      "memory": "12.7 MB",
+      "runtime": "13 ms",
+      "status": "Accepted",
+      "timestamp": 1789885661
+    },
+    {
+      "code_saved": true,
+      "id": "2147395099",
+      "lang": "python",
+      "memory": "12.6 MB",
+      "runtime": "2 ms",
+      "status": "Accepted",
+      "timestamp": 1789885687
+    },
+    {
+      "code_saved": true,
+      "id": "2147395265",
+      "lang": "python",
+      "memory": "12.6 MB",
+      "runtime": "5 ms",
+      "status": "Accepted",
+      "timestamp": 1789885698
+    },
+    {
+      "code_saved": true,
+      "id": "2147395438",
+      "lang": "python",
+      "memory": "12.5 MB",
+      "runtime": "4 ms",
+      "status": "Accepted",
+      "timestamp": 1789885708
+    }
+  ],
+  "title": "Minimum Operations to Make Array Sum Divisible by K",
+  "topics": [
+    "Array",
+    "Math"
+  ],
+  "url": "https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/"
+}

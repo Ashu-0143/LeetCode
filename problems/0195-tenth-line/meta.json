@@ -3,7 +3,7 @@
   "content_markdown": "Given a text file `file.txt`, print just the 10th line of the file.\r\n\r\n\n**Example:**\r\n\r\n\nAssume that `file.txt` has the following content:\r\n\r\n\n```\n\r\nLine 1\r\nLine 2\r\nLine 3\r\nLine 4\r\nLine 5\r\nLine 6\r\nLine 7\r\nLine 8\r\nLine 9\r\nLine 10\r\n\n```\n\n\r\n\r\n\nYour script should output the tenth line, which is:\r\n\r\n\n```\n\r\nLine 10\r\n\n```\n\n\r\n\r\n**Note:**\n\r\n1. If the file contains less than 10 lines, what should you output?\n\r\n2. There's at least three different solutions. Try to explore all possibilities.",
   "content_unavailable_reason": null,
   "difficulty": "Easy",
-  "last_synced_at": "2026-08-28T12:00:51.082164+00:00",
+  "last_synced_at": "2026-12-25T07:28:46.059918+00:00",
   "number": "195",
   "slug": "tenth-line",
   "submissions": [
@@ -42,6 +42,42 @@
       "runtime": "23 ms",
       "status": "Accepted",
       "timestamp": 1787737377
+    },
+    {
+      "code_saved": true,
+      "id": "2147396696",
+      "lang": "bash",
+      "memory": "3.9 MB",
+      "runtime": "21 ms",
+      "status": "Accepted",
+      "timestamp": 1789885791
+    },
+    {
+      "code_saved": true,
+      "id": "2147396762",
+      "lang": "bash",
+      "memory": "3.8 MB",
+      "runtime": "23 ms",
+      "status": "Accepted",
+      "timestamp": 1789885795
+    },
+    {
+      "code_saved": true,
+      "id": "2147396951",
+      "lang": "bash",
+      "memory": "3.9 MB",
+      "runtime": "17 ms",
+      "status": "Accepted",
+      "timestamp": 1789885809
+    },
+    {
+      "code_saved": true,
+      "id": "2147397132",
+      "lang": "bash",
+      "memory": "4 MB",
+      "runtime": "20 ms",
+      "status": "Accepted",
+      "timestamp": 1789885820
     }
   ],
   "title": "Tenth Line",

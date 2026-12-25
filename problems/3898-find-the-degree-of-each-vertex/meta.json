@@ -1,0 +1,36 @@
+{
+  "content_fetched": true,
+  "content_markdown": "You are given a 2D integer array `matrix` of size `n x n` representing the adjacency matrix of an undirected graph with `n` vertices labeled from 0 to `n - 1`.\n\n- `matrix[i][j] = 1` indicates that there is an edge between vertices `i` and `j`.\n\n- `matrix[i][j] = 0` indicates that there is no edge between vertices `i` and `j`.\n\nThe **degree** of a vertex is the number of edges connected to it.\n\nReturn an integer array `ans` of size `n` where `ans[i]` represents the degree of vertex `i`.\n\n \n\n**Example 1:**\n\n*[image omitted — view on LeetCode]*\n\n**Input:** matrix = [[0,1,1],[1,0,1],[1,1,0]]\n\n**Output:** [2,2,2]\n\n**Explanation:**\n\n- Vertex 0 is connected to vertices 1 and 2, so its degree is 2.\n\n- Vertex 1 is connected to vertices 0 and 2, so its degree is 2.\n\n- Vertex 2 is connected to vertices 0 and 1, so its degree is 2.\n\nThus, the answer is `[2, 2, 2]`.\n\n**Example 2:**\n\n*[image omitted — view on LeetCode]*\n\n**Input:** matrix = [[0,1,0],[1,0,0],[0,0,0]]\n\n**Output:** [1,1,0]\n\n**Explanation:**\n\n- Vertex 0 is connected to vertex 1, so its degree is 1.\n\n- Vertex 1 is connected to vertex 0, so its degree is 1.\n\n- Vertex 2 is not connected to any vertex, so its degree is 0.\n\nThus, the answer is `[1, 1, 0]`.\n\n**Example 3:**\n\n**Input:** matrix = [[0]]\n\n**Output:** [0]\n\n**Explanation:**\n\nThere is only one vertex and it has no edges connected to it. Thus, the answer is `[0]`.\n\n \n\n**Constraints:**\n\n- `1 <= n == matrix.length == matrix[i].length <= 100`​​​​​​​\n\n- `​​​​​​​matrix[i][i] == 0`\n\n- `matrix[i][j]` is either 0 or 1\n\n- `matrix[i][j] == matrix[j][i]`",
+  "content_unavailable_reason": null,
+  "difficulty": "Easy",
+  "last_synced_at": "2026-12-25T07:28:50.068552+00:00",
+  "number": "3898",
+  "slug": "find-the-degree-of-each-vertex",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2147399630",
+      "lang": "python",
+      "memory": "12.7 MB",
+      "runtime": "8 ms",
+      "status": "Accepted",
+      "timestamp": 1789885992
+    },
+    {
+      "code_saved": true,
+      "id": "2147400649",
+      "lang": "python",
+      "memory": "12.7 MB",
+      "runtime": "3 ms",
+      "status": "Accepted",
+      "timestamp": 1789886060
+    }
+  ],
+  "title": "Find the Degree of Each Vertex",
+  "topics": [
+    "Array",
+    "Graph Theory",
+    "Matrix"
+  ],
+  "url": "https://leetcode.com/problems/find-the-degree-of-each-vertex/"
+}

@@ -6,58 +6,58 @@ An automatically maintained archive of my LeetCode solutions, synced automatical
 
 ## 📊 LeetCode Dashboard
 
-_Last synced: 2026-12-25 11:40 IST_
+_Last synced: 2026-12-25 12:58 IST_
 
 ### Overall Progress
 
 | Metric | Count |
 | --- | --- |
-| Unique problems solved | **17** |
-| Total submissions | 64 |
-| Accepted submissions | 23 |
-| Failed submissions | 41 |
+| Unique problems solved | **24** |
+| Total submissions | 87 |
+| Accepted submissions | 44 |
+| Failed submissions | 43 |
 
 ### Difficulty
 
 | Difficulty | Solved | % | |
 | --- | --- | --- | --- |
-| Easy | 17 | 100.0% | `████████████████████` |
-| Medium | 0 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
+| Easy | 21 | 87.5% | `██████████████████░░` |
+| Medium | 3 | 12.5% | `██░░░░░░░░░░░░░░░░░░` |
 | Hard | 0 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 
 ### Languages
 
 | Language | Solved | % |
 | --- | --- | --- |
-| C | 14 | 82.4% |
-| Python | 2 | 11.8% |
-| Bash | 1 | 5.9% |
+| C | 18 | 75.0% |
+| Python | 5 | 20.8% |
+| Bash | 1 | 4.2% |
 
 ### Streak
 
-🔥 **Current streak:** 0 day(s)  
+🔥 **Current streak:** 1 day(s)  
 🏆 **Longest streak:** 4 day(s)
 
 ### Recent Problems
 
 | Problem | Difficulty | Language | Status | Date |
 | --- | --- | --- | --- | --- |
+| [Bulb Switcher](problems/0319-bulb-switcher/) | Medium | Python | Accepted | Dec 24, 2026 |
+| [Find the Degree of Each Vertex](problems/3898-find-the-degree-of-each-vertex/) | Easy | Python | Accepted | Sep 20, 2026 |
+| [Tenth Line](problems/0195-tenth-line/) | Easy | Bash | Accepted | Sep 20, 2026 |
+| [Minimum Operations to Make Array Sum Divisible by K](problems/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy | Python | Accepted | Sep 20, 2026 |
+| [GCD of Odd and Even Sums](problems/3658-gcd-of-odd-and-even-sums/) | Easy | Python | Accepted | Sep 20, 2026 |
+| [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C | Accepted | Sep 16, 2026 |
+| [Maximum Substrings With Distinct Start](problems/3760-maximum-substrings-with-distinct-start/) | Medium | C | Accepted | Sep 13, 2026 |
+| [Rotate Image](problems/0048-rotate-image/) | Medium | C | Accepted | Sep 12, 2026 |
 | [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C | Accepted | Sep 03, 2026 |
 | [Shuffle the Array](problems/1470-shuffle-the-array/) | Easy | C | Accepted | Sep 03, 2026 |
-| [Palindrome Number](problems/0009-palindrome-number/) | Easy | Python | Accepted | Aug 28, 2026 |
-| [Smallest Missing Integer Greater Than Sequential Prefix Sum](problems/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy | C | Accepted | Aug 28, 2026 |
-| [Two Sum](problems/0001-two-sum/) | Easy | C | Accepted | Aug 27, 2026 |
-| [Linked List Cycle](problems/0141-linked-list-cycle/) | Easy | C | Accepted | Aug 26, 2026 |
-| [Tenth Line](problems/0195-tenth-line/) | Easy | Bash | Accepted | Aug 26, 2026 |
-| [Happy Number](problems/0202-happy-number/) | Easy | C | Accepted | Aug 23, 2026 |
-| [Merge Two Sorted Lists](problems/0021-merge-two-sorted-lists/) | Easy | C | Accepted | Aug 22, 2026 |
-| [Kids With the Greatest Number of Candies](problems/1431-kids-with-the-greatest-number-of-candies/) | Easy | C | Accepted | Aug 19, 2026 |
 
 ### Weekly / Monthly / Yearly Progress
 
-- This week: **0** unique problem(s) solved
-- This month: **0** unique problem(s) solved
-- This year: **17** unique problem(s) solved
+- This week: **1** unique problem(s) solved
+- This month: **1** unique problem(s) solved
+- This year: **24** unique problem(s) solved
 
 ### Monthly Activity
 
@@ -65,6 +65,6 @@ _Last synced: 2026-12-25 11:40 IST_
 
 ### Topics
 
-Array (8), Hash Table (5), Math (5), String (4), Two Pointers (3), Linked List (2), Recursion (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Trie (1), Stack (1), Bracket Sequences (1)
+Array (11), Math (9), Hash Table (6), String (5), Linked List (3), Recursion (3), Two Pointers (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Trie (1), Stack (1)
 
 <!-- LC-SYNC:README-AUTO:END -->
