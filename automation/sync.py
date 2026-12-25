@@ -84,47 +84,110 @@ def _normalize_submission(raw: dict) -> dict:
     }
 
 
-def _fetch_new_submissions(client: LeetCodeClient, index: dict, full: bool, limit: int | None) -> list[dict]:
-    """Page through submissionList newest-first, returning normalized
-    submissions not already present in index, newest first.
 
-    Incremental mode stops as soon as it sees a submission id already in the
-    index (everything older is guaranteed already synced). Full mode walks
-    every page up to the safety cap, still skipping known ids.
+def _fetch_new_submissions(
+    client: LeetCodeClient,
+    index: dict,
+    full: bool,
+    limit: int | None,
+) -> list[dict]:
+    """
+    Fetch submissions newest-first.
+
+    Incremental mode processes the entire page containing known submissions
+    before stopping. This avoids dropping unseen submissions that might
+    appear after a known ID in the same page.
+
+    Full mode walks the available history up to MAX_SUBMISSION_PAGES.
     """
     known_ids = set(index.get("submissions", {}).keys())
     collected: list[dict] = []
+
     offset = 0
     last_key = None
     pages = 0
 
     while pages < config.MAX_SUBMISSION_PAGES:
         pages += 1
-        page = client.fetch_submission_page(offset=offset, limit=config.SUBMISSIONS_PAGE_SIZE, last_key=last_key)
+
+        log.info(
+            "Fetching submission page %d (offset=%d)",
+            pages,
+            offset,
+        )
+
+        page = client.fetch_submission_page(
+            offset=offset,
+            limit=config.SUBMISSIONS_PAGE_SIZE,
+            last_key=last_key,
+        )
+
         raw_subs = page.get("submissions") or []
+
         if not raw_subs:
+            log.info("No more submissions returned.")
             break
 
         hit_known = False
+
         for raw in raw_subs:
-            sub = _normalize_submission(raw)
+            try:
+                sub = _normalize_submission(raw)
+            except (KeyError, TypeError, ValueError) as exc:
+                log.warning("Skipping malformed submission: %s", exc)
+                continue
+
             if sub["id"] in known_ids:
                 hit_known = True
-                if not full:
-                    break
+                log.debug("Already synced: %s", sub["id"])
                 continue
+
+            log.info(
+                "Discovered submission %s: %s (%s)",
+                sub["id"],
+                sub["titleSlug"],
+                sub["status"],
+            )
+
             collected.append(sub)
-            if limit and len(collected) >= limit:
+
+            if limit is not None and len(collected) >= limit:
                 return collected
 
+        # Stop only AFTER processing the complete page.
         if hit_known and not full:
+            log.info(
+                "Reached previously synced submissions. "
+                "Stopping incremental scan after page %d.",
+                pages,
+            )
             break
+
         if not page.get("hasNext"):
+            log.info("LeetCode reports no additional pages.")
             break
+
+        next_key = page.get("lastKey")
+
+        # Protect against a broken/repeated cursor.
+        if next_key == last_key and next_key is not None:
+            log.warning("LeetCode returned a repeated pagination cursor.")
+            break
+
+        last_key = next_key
         offset += config.SUBMISSIONS_PAGE_SIZE
-        last_key = page.get("lastKey")
+
+    if pages >= config.MAX_SUBMISSION_PAGES:
+        log.warning(
+            "Reached MAX_SUBMISSION_PAGES (%d). "
+            "Some older submissions may remain unfetched.",
+            config.MAX_SUBMISSION_PAGES,
+        )
+
+    log.info("Discovered %d unseen submissions.", len(collected))
 
     return collected
+
 
 
 def _get_or_fetch_question(client: LeetCodeClient, meta: dict | None, slug: str) -> dict:
