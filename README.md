@@ -6,7 +6,7 @@ An automatically maintained archive of my LeetCode solutions, synced automatical
 
 ## 📊 LeetCode Dashboard
 
-_Last synced: 2026-12-26 18:44 IST_
+_Last synced: 2026-12-27 03:25 IST_
 
 ### Overall Progress
 
@@ -36,7 +36,7 @@ _Last synced: 2026-12-26 18:44 IST_
 
 ### Streak
 
-🔥 **Current streak:** 2 day(s)  
+🔥 **Current streak:** 0 day(s)  
 🏆 **Longest streak:** 4 day(s)
 
 ### Recent Problems
