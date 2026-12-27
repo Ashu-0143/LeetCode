@@ -86,3 +86,19 @@ In this implementation:
 **Intended complexity:** Each digit-square pass is O(d), where d is the number of digits; cycle detection should use a properly initialized set or Floyd's cycle method.
 
 <!-- LC-SYNC:EXPLANATION:END -->
+
+<!-- LC-SYNC:EXPLANATION:START -->
+
+## How the solution works
+
+The intended idea is to repeatedly replace a number with the sum of the squares of its digits. The process ends successfully if the value becomes 1; if a value repeats, the process is stuck in a cycle.
+
+In this code, `snprintf` converts the current number to text. The loop converts each character back to a digit with `str[i] - '0'`, squares it, and adds it to `temp`. The result is converted back to text and processed again. `strr` is intended to help detect repeated values by storing sums at an index derived from `temp % 9`.
+
+**Example of the intended transformation:** `19 → 82 → 68 → 100 → 1`.
+
+**Important code issues:** `temp` is read in the `while` condition before it is initialized, and `strr` is never initialized. Both cause undefined behavior in C. Using only `temp % 9` as the repeat-table index can also confuse different values. This implementation needs correction before it can be relied on.
+
+**Intended complexity:** Each digit-square pass is O(d), where d is the number of digits. A correct version can use a set or Floyd's cycle detection.
+
+<!-- LC-SYNC:EXPLANATION:END -->
