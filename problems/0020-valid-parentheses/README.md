@@ -83,20 +83,22 @@ An input string is valid if:
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function uses an array as a stack to remember opening brackets.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** String, Stack, Bracket Sequences
+1. It rejects odd-length strings, because brackets must be paired.
+2. It rejects a string that starts with a closing bracket.
+3. When it sees `(`, `[` or `{`, it pushes that character by increasing `top`.
+4. When it sees a closing bracket, it checks the most recently pushed opening bracket. The types must match. If they do, it pops by decreasing `top`; otherwise it returns false.
+5. At the end, `top` must be `-1`. Any remaining opening bracket means the string is unbalanced.
 
-### Review notes
+**Example:** `([])` pushes `(`, pushes `[`, pops `[`, then pops `(`. The stack is empty, so it returns true.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(n) stack space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The loop also visits the terminating `\\0`, which does not change the stack. The final `printf` is debugging output, not part of the algorithm.
+
+<!-- LC-SYNC:EXPLANATION:END -->
