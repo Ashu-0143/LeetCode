@@ -1,9 +1,12 @@
 name: Sync LeetCode
 
 on:
+  push:
+    paths:
+      - "automation/lc_sync/**"
+      - "automation/sync.py"
+      - ".github/workflows/sync.yml"
   schedule:
-    # Every 6 hours. Frequent enough to pick up same-day solves without
-    # hammering LeetCode's unofficial endpoint. Adjust to taste.
     - cron: "17 */6 * * *"
   workflow_dispatch:
     inputs:
@@ -13,12 +16,11 @@ on:
         default: "false"
         type: boolean
       dry_run:
-        description: "Dry run (show what would happen, commit nothing)"
+        description: "Dry run (show what would happen; commit nothing)"
         required: false
         default: "false"
         type: boolean
 
-# Avoid two syncs racing each other and committing on top of one another.
 concurrency:
   group: leetcode-sync
   cancel-in-progress: false
@@ -35,15 +37,12 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
       - name: Install dependencies
         run: pip install -r automation/requirements.txt
-
       - name: Run sync
         id: sync
         env:
@@ -54,7 +53,6 @@ jobs:
           if [ "${{ inputs.full }}" = "true" ]; then ARGS="$ARGS --full"; fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           python automation/sync.py $ARGS
-
       - name: Commit and push changes
         if: ${{ inputs.dry_run != 'true' }}
         run: |
