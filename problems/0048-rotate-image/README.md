@@ -55,20 +55,21 @@ You have to rotate the image **in-place**, which means you have to modify the in
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function rotates the square matrix 90 degrees clockwise in place, without creating another matrix.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array, Math, Matrix
+It performs two operations on every row/column:
 
-### Review notes
+1. **Transpose the matrix:** The nested `i` and `j` loops visit only positions above the main diagonal (`j = i + 1`). Each `matrix[i][j]` is swapped with `matrix[j][i]`. Rows become columns.
+2. **Reverse each row:** The `k` loop swaps the leftmost and rightmost values, then moves inward. This reverses each row.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Example:** `[[1,2],[3,4]]` becomes `[[1,3],[2,4]]` after transposing, then `[[3,1],[4,2]]` after reversing rows.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Complexity:** O(n²) time and O(1) extra space for an n × n matrix.
+
+**Code note:** `*matrixColSize = matrixSize` reports that each row still has n columns.
+
+<!-- LC-SYNC:EXPLANATION:END -->
