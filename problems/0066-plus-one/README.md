@@ -69,20 +69,22 @@ Thus, the result should be [1,0].
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The solution copies the input digits, then adds one starting from the rightmost digit. The helper `valueChanger` handles carrying recursively.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array, Math
+1. `plusOne` allocates a new array and copies every input digit into it, so the original input is not modified.
+2. It sets `*returnSize` to the original length and calls `valueChanger`.
+3. If the last digit is `9`, the helper changes it to `0` and calls itself for the digit to its left. This is the carry moving left.
+4. If a digit is not `9`, it increments that digit and returns; no more carry is needed.
+5. If recursion reaches `size == 0`, every original digit was `9`. It expands the array with `realloc`, shifts the zeros one place right, puts `1` at the front, and increases the returned size.
 
-### Review notes
+**Example:** `[1, 2, 9]` becomes `[1, 3, 0]`; `[9, 9]` becomes `[1, 0, 0]`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(n) extra space for the copied result; recursion depth is O(n) in the all-nines case.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The code does not check whether `malloc` or `realloc` failed.
+
+<!-- LC-SYNC:EXPLANATION:END -->
