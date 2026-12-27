@@ -65,20 +65,24 @@ Given the `head` of a singly linked list, reverse the list, and return *the reve
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This C solution reverses a singly linked list recursively. The global pointer `temp2` remembers the original tail, which becomes the new head.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Linked List, Recursion
+1. `reverseList` handles an empty list or a one-node list immediately.
+2. Otherwise it calls `reverse(head, head->next)`.
+3. `reverse` keeps calling itself with the next node until `temp` reaches the original tail.
+4. At the tail, it stores that node in `temp2`.
+5. As recursion unwinds, each node changes its `next` pointer to point to the node before it (`temp->next = head`). This reverses the links one by one.
+6. Back in `reverseList`, `temp3->next = NULL` removes the old forward link from the original head, making it the new tail.
+7. It returns `temp2`, the original tail and new head.
 
-### Review notes
+**Example:** `1 → 2 → 3 → NULL` becomes `3 → 2 → 1 → NULL`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(n) recursion-stack space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** `temp2` is global, so the function is not reentrant or safe for concurrent calls.
+
+<!-- LC-SYNC:EXPLANATION:END -->
