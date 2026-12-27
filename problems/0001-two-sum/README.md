@@ -68,20 +68,21 @@ You can return the answer in any order.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function checks every possible pair of array positions until it finds two values whose sum equals `target`.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array, Hash Table
+1. It allocates space for two answer indices and initializes them to zero.
+2. The outer loop chooses the first index `i`.
+3. The inner loop starts at `i + 1`, so it only checks elements after the first one. This avoids using the same element twice and avoids checking the same pair in reverse order.
+4. It adds `nums[i]` and `nums[j]`. When the sum matches `target`, it stores both indices, sets `*returnSize` to `2`, and returns the array.
 
-### Review notes
+**Example:** For `[2, 7, 11, 15]` with target `9`, it checks `2 + 7`, finds `9`, and returns `[0, 1]`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n²) time in the worst case; O(1) auxiliary space, excluding the two-element result allocation.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** It assumes a solution exists. If none is found, it returns `[0, 0]` without setting `*returnSize`.
+
+<!-- LC-SYNC:EXPLANATION:END -->
