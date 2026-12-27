@@ -60,20 +60,22 @@ Return *the **smallest** integer* `x` *missing from* `nums` *such that* `x` *is 
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function first finds the sum of the longest consecutive-increasing prefix, then searches upward for the smallest integer greater than that sum that does not appear in the array.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array, Hash Table, Sorting
+1. It initializes `sum` with the first element.
+2. It builds `arr`, a lookup table where `arr[value] = 1` means that value appears in `nums`. At the same time, `max` becomes the sum of all array values.
+3. It scans adjacent values. If the next value is exactly one greater than the previous value, it adds it to the sequential-prefix sum.
+4. At the first break in the sequence, it checks whether `sum` is already present. If it is, it increases the candidate until it finds a value whose lookup entry is zero.
+5. That first absent value is returned.
 
-### Review notes
+**Example:** For a prefix `1, 2, 3`, the prefix sum is 6. The search starts at 6 and returns the first value above 6 that is not in the input.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n + r) time and O(r) space, where r is the candidate-value range searched in the lookup array.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The fixed `arr[2500]` requires every input value to be a valid index in that range. The code relies on the problem constraints for that assumption.
+
+<!-- LC-SYNC:EXPLANATION:END -->
