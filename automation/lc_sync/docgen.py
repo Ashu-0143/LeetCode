@@ -25,7 +25,7 @@ def _default_explanation(meta: dict) -> str:
         source = f"[solution.{ext}](solution.{ext})"
     else:
         source = "the recorded submission source"
-    return "\\n".join([
+    return "\n".join([
         _EXPLANATION_START,
         "",
         "## How the solution works",
@@ -77,7 +77,7 @@ def _submission_table(submissions: list[dict]) -> str:
             f"| {date_str} | {_status_badge(sub['status'])} | {lang_name} | "
             f"{sub.get('runtime') or '—'} | {sub.get('memory') or '—'} | {code_link} |"
         )
-    return "\\n".join(rows)
+    return "\n".join(rows)
 
 
 def _latest_submission(submissions: list[dict]) -> dict | None:
@@ -121,12 +121,12 @@ def build_auto_block(meta: dict) -> str:
             f"_Problem statement could not be reliably retrieved. See it on LeetCode: {meta.get('url')}_"
         )
     lines.extend(["", "## Submission History", "", _submission_table(submissions), "", config.AUTO_END])
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 
 def render_problem_readme(meta: dict, existing_content: str | None) -> str:
     explanation = _preserve_explanation(existing_content, meta)
-    return f"{build_auto_block(meta)}\\n\\n{explanation}\\n"
+    return f"{build_auto_block(meta)}\n\n{explanation}\n"
 
 
 def write_problem_readme(problem_path: Path, meta: dict) -> None:
