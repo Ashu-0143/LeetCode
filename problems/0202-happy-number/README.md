@@ -65,20 +65,24 @@ Return `true` *if* `n` *is a happy number, and* `false` *if not*.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The intended idea is to repeatedly replace a number with the sum of the squares of its digits, stopping if the value becomes 1. If the process repeats a value, it is in a cycle and the number is not happy.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm
+In this implementation:
 
-### Review notes
+1. `snprintf` turns the current number into digit characters in `str`.
+2. The loop converts each character back to a digit with `str[i] - '0'`.
+3. It squares each digit and adds the squares into `temp`.
+4. It uses `temp % 9` as an index into `strr` and stores the value there to try to detect a repeat.
+5. It converts the new sum back into text and repeats until `temp` becomes 1.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Example of the intended transformation:** `19 → 1² + 9² = 82 → 8² + 2² = 68 → 6² + 8² = 100 → 1`.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Important code issues:** `temp` is read in the `while` condition before it is initialized, and `strr` is never initialized. Both make the C program's behavior undefined. Also, using only `temp % 9` as the repeat-table index can overwrite or confuse different values. This implementation needs fixes before it can be relied on.
+
+**Intended complexity:** Each digit-square pass is O(d), where d is the number of digits; cycle detection should use a properly initialized set or Floyd's cycle method.
+
+<!-- LC-SYNC:EXPLANATION:END -->
