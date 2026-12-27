@@ -73,3 +73,20 @@ It performs two operations on every row/column:
 **Code note:** `*matrixColSize = matrixSize` reports that each row still has n columns.
 
 <!-- LC-SYNC:EXPLANATION:END -->
+
+<!-- LC-SYNC:EXPLANATION:START -->
+
+## How the solution works
+
+The function rotates a square matrix 90 degrees clockwise in place.
+
+1. **Transpose:** The nested loops visit positions above the main diagonal and swap `matrix[i][j]` with `matrix[j][i]`. Rows become columns.
+2. **Reverse each row:** The `k` loop swaps the leftmost and rightmost values, then moves inward.
+
+**Example:** `[[1,2],[3,4]]` becomes `[[1,3],[2,4]]` after transposing, then `[[3,1],[4,2]]` after reversing rows.
+
+**Complexity:** O(n²) time and O(1) extra space for an n × n matrix.
+
+**Code note:** `*matrixColSize = matrixSize` reports that each row still has n columns.
+
+<!-- LC-SYNC:EXPLANATION:END -->
