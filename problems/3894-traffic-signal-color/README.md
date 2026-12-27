@@ -57,20 +57,19 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The method returns a signal color based on the value of `timer`, using a chained conditional expression.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Math, String, Simulation
+- If `timer == 0`, it returns `"Green"`.
+- Otherwise, if `timer == 30`, it returns `"Orange"`.
+- Otherwise, if `30 < timer <= 90`, it returns `"Red"`.
+- Every other value returns `"Invalid"`.
 
-### Review notes
+**Example:** `timer = 0` gives `Green`; `timer = 45` gives `Red`; `timer = 20` gives `Invalid`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(1) time and O(1) extra space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+<!-- LC-SYNC:EXPLANATION:END -->
