@@ -68,20 +68,20 @@ Line 10
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This solution uses the Unix `sed` command to print one specific line from a text file.
 
-- **Accepted language:** Bash
-- **Solution file:** [solution.sh](solution.sh)
-- **LeetCode topics:** Shell
+- `sed` reads and processes the input file.
+- `10p` means “print line 10”.
+- `file.txt` is the input filename.
 
-### Review notes
+So the command prints only the tenth line of `file.txt`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) input scanning in the general case, where n is the number of lines read; the command does not load the whole file into a shell variable.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The command expects a file named `file.txt` in the working directory, as provided by the LeetCode shell environment.
+
+<!-- LC-SYNC:EXPLANATION:END -->
