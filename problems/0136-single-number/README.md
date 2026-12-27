@@ -52,20 +52,21 @@ You must implement a solution with a linear runtime complexity and use only co
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The Python expression builds a string containing only values that occur exactly once, then converts that string to an integer.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Array, Bit Manipulation
+1. The list comprehension visits every value `i` in `nums`.
+2. `nums.count(i)` counts how many times that value appears in the whole list.
+3. If the count is 1, `str(i)` is included; otherwise an empty string is included.
+4. `''.join(...)` combines the selected text, and `int(...)` converts it back to a number.
 
-### Review notes
+**Example:** For `[2, 2, 5]`, both `2`s are omitted and `5` is included, so the result is `5`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n²) time because `count` scans the list for each element; O(n) extra space for the intermediate strings.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** This relies on the problem guarantee that exactly one value occurs once and all others occur twice. A bitwise XOR solution is more efficient (O(n) time and O(1) extra space).
+
+<!-- LC-SYNC:EXPLANATION:END -->
