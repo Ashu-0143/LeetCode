@@ -85,20 +85,18 @@ Given a roman numeral, convert it to an integer.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+`valueFinder` converts one Roman character to its numeric value: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Hash Table, Math, String
+The main function scans from right to left. For each character, it compares its value with the value immediately to its right. If the right-hand value is larger, the current value is subtracted; otherwise it is added. This handles subtractive pairs such as IV (5 - 1).
 
-### Review notes
+**Example:** For `MCM`, it adds 1000 for M, subtracts 100 for C because the next value is 1000, then adds 1000: total 1900.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(1) extra space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The loop first visits `s[len]`, the null terminator. `valueFinder` returns 0 for it, so it does not change the result.
+
+<!-- LC-SYNC:EXPLANATION:END -->
