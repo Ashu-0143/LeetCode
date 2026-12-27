@@ -70,17 +70,3 @@ The Python expression builds a string containing only values that occur exactly 
 **Code note:** This relies on the problem guarantee that exactly one value occurs once and all others occur twice. A bitwise XOR solution is more efficient (O(n) time and O(1) extra space).
 
 <!-- LC-SYNC:EXPLANATION:END -->
-
-<!-- LC-SYNC:EXPLANATION:START -->
-
-## How the solution works
-
-The Python expression keeps values that occur exactly once. For each `i`, `nums.count(i)` scans the list. If the count is 1, the list comprehension includes `str(i)`; otherwise it includes an empty string. `join` combines the selected text, and `int` converts it back to a number.
-
-**Example:** `[2,2,5]` omits both 2s and includes 5, returning `5`.
-
-**Complexity:** O(n²) time because `count` scans the list for every item; O(n) extra space for intermediate strings.
-
-**Code note:** This relies on the problem guarantee that exactly one value occurs once and all others occur twice. XOR would solve it in O(n) time and O(1) extra space.
-
-<!-- LC-SYNC:EXPLANATION:END -->

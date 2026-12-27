@@ -95,15 +95,3 @@ This function uses Floyd's slow-and-fast pointer method to detect whether a link
 **Complexity:** O(n) time and O(1) extra space.
 
 <!-- LC-SYNC:EXPLANATION:END -->
-
-<!-- LC-SYNC:EXPLANATION:START -->
-
-## How the solution works
-
-This function uses Floyd's slow-and-fast pointer method. Both pointers start at `head`. On each iteration, `slow` moves one node and `fast` moves two. Before moving, the code checks whether the fast pointer has enough next links to move safely. If it cannot move two steps, the list ends and there is no cycle. If `slow == fast`, the fast pointer has caught the slow pointer inside a loop, so the function returns true.
-
-**Example:** In `1 → 2 → 3 → 2 ...`, the pointers eventually meet, proving that a cycle exists.
-
-**Complexity:** O(n) time and O(1) extra space.
-
-<!-- LC-SYNC:EXPLANATION:END -->

@@ -82,17 +82,3 @@ The function finds the last word by using Python string operations in one expres
 **Code note:** This works for the problem's space-separated English words. Multiple spaces between words create empty list elements, but the final element is still the last word after the trailing spaces are stripped.
 
 <!-- LC-SYNC:EXPLANATION:END -->
-
-<!-- LC-SYNC:EXPLANATION:START -->
-
-## How the solution works
-
-The function finds the last word with Python string operations. `strip()` removes spaces at the beginning and end. `split(' ')` divides the remaining text at spaces. `[-1]` selects the final piece, and `len(...)` returns its length.
-
-**Example:** `"Hello World   "` becomes `"Hello World"`; the final piece is `"World"`, length 5.
-
-**Complexity:** O(n) time and O(n) extra space for the stripped string and split list.
-
-**Code note:** Multiple spaces between words create empty pieces, but the last non-trailing piece is still the final word.
-
-<!-- LC-SYNC:EXPLANATION:END -->
