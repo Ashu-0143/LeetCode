@@ -85,3 +85,15 @@ So the command prints only the tenth line of `file.txt`.
 **Code note:** The command expects a file named `file.txt` in the working directory, as provided by the LeetCode shell environment.
 
 <!-- LC-SYNC:EXPLANATION:END -->
+
+<!-- LC-SYNC:EXPLANATION:START -->
+
+## How the solution works
+
+This solution uses Unix `sed` to print one line from a text file. `10p` means “print line 10”, and `file.txt` is the input filename. The command therefore outputs only the tenth line.
+
+**Complexity:** O(n) input scanning in the general case, where n is the number of lines read.
+
+**Code note:** It expects `file.txt` in the current working directory, as provided by the LeetCode shell environment.
+
+<!-- LC-SYNC:EXPLANATION:END -->
