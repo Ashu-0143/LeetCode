@@ -5,7 +5,7 @@
 **Difficulty:** Easy  |  **LeetCode:** [power-of-two](https://leetcode.com/problems/power-of-two/)
 **Topics:** Math, Bit Manipulation, Recursion
 
-**Latest submission:** ✅ Accepted in C — see [`solution.c`](solution.c)
+**Latest submission:** ✅ Accepted in C — see [solution.c](solution.c)
 
 ## Problem Statement
 
@@ -69,21 +69,18 @@ An integer `n` is a power of two, if there exists an integer `x` such that `n ==
 
 <!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
 
-### My Approach
+## Solution reference
 
-_How I personally solved it — write this yourself._
+This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
 
-### Complexity
+- **Accepted language:** C
+- **Solution file:** [solution.c](solution.c)
+- **LeetCode topics:** Math, Bit Manipulation, Recursion
 
-- Time complexity:
-- Space complexity:
+### Review notes
 
-### My Notes
-
-_Mistakes made, edge cases missed, anything worth remembering._
-
-### What I Learned
-
-_Anything useful for next time._
+- Check the constraints and edge cases in the problem statement.
+- Read the linked implementation to see how the recorded solution handles the problem.
+- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
 
 <!-- LC-SYNC:PERSONAL:END -->

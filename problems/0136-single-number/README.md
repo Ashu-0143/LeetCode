@@ -5,7 +5,7 @@
 **Difficulty:** Easy  |  **LeetCode:** [single-number](https://leetcode.com/problems/single-number/)
 **Topics:** Array, Bit Manipulation
 
-**Latest submission:** ✅ Accepted in Python — see [`solution.py`](solution.py)
+**Latest submission:** ✅ Accepted in Python — see [solution.py](solution.py)
 
 ## Problem Statement
 
@@ -54,21 +54,18 @@ You must implement a solution with a linear runtime complexity and use only co
 
 <!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
 
-### My Approach
+## Solution reference
 
-_How I personally solved it — write this yourself._
+This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
 
-### Complexity
+- **Accepted language:** Python
+- **Solution file:** [solution.py](solution.py)
+- **LeetCode topics:** Array, Bit Manipulation
 
-- Time complexity:
-- Space complexity:
+### Review notes
 
-### My Notes
-
-_Mistakes made, edge cases missed, anything worth remembering._
-
-### What I Learned
-
-_Anything useful for next time._
+- Check the constraints and edge cases in the problem statement.
+- Read the linked implementation to see how the recorded solution handles the problem.
+- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
 
 <!-- LC-SYNC:PERSONAL:END -->
