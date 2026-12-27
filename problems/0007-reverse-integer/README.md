@@ -58,20 +58,23 @@ Given a signed 32-bit integer `x`, return `x`* with its digits reversed*. If rev
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This Python solution reverses the digits by treating the number as text.
 
-- **Accepted language:** Python3
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Math
+1. `str(x)` converts the integer to a string.
+2. `[::-1]` reverses the characters.
+3. `.replace("-", "")` removes the minus sign from its reversed position.
+4. `limit` is set to the largest allowed positive or negative 32-bit magnitude.
+5. If the reversed text has ten digits, it is compared with that limit. An out-of-range result returns `0`.
+6. The text is converted to an integer and the original sign is applied.
 
-### Review notes
+**Example:** `-120` becomes `021`, then integer `21`, and finally `-21`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(d) time and O(d) space for d digits.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** Equal-length numeric strings can be compared lexicographically, which is how the boundary check works.
+
+<!-- LC-SYNC:EXPLANATION:END -->
