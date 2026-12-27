@@ -88,3 +88,19 @@ The solution copies the input digits, then adds one starting from the rightmost 
 **Code note:** The code does not check whether `malloc` or `realloc` failed.
 
 <!-- LC-SYNC:EXPLANATION:END -->
+
+<!-- LC-SYNC:EXPLANATION:START -->
+
+## How the solution works
+
+The solution copies the input digits, then adds one from right to left. `plusOne` allocates a new array and copies the input, preserving the original. It sets `*returnSize` and calls `valueChanger`.
+
+If the last digit is 9, `valueChanger` changes it to 0 and recursively moves to the digit on the left. If it finds a digit below 9, it increments that digit and stops carrying. If recursion reaches `size == 0`, every digit was 9: it grows the array with `realloc`, shifts the digits right, places 1 at the front, and increases the result size.
+
+**Examples:** `[1,2,9]` becomes `[1,3,0]`; `[9,9]` becomes `[1,0,0]`.
+
+**Complexity:** O(n) time and O(n) extra space for the copy; recursion depth is O(n) in the all-nines case.
+
+**Code note:** Allocation failures from `malloc` and `realloc` are not checked.
+
+<!-- LC-SYNC:EXPLANATION:END -->
