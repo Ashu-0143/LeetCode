@@ -53,20 +53,16 @@ If there is no common prefix, return an empty string `""`.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function uses the first string as its working prefix. For each other string, it compares characters with the first string. When characters differ at a position, it writes `\\0` into the first string at that position. The returned C string therefore ends at the first mismatch.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array, String, Trie
+**Example:** With `flower`, `flow`, and `flight`, the first two positions match (`f`, `l`), then the next position differs. The first string becomes `fl\\0wer`, and the returned prefix is `fl`.
 
-### Review notes
+**Important code issue:** `small` is declared but never initialized before `if (tmp < small)`. Reading an uninitialized local variable is undefined behavior in C. The value is also not used to limit the later comparisons. This implementation should be corrected before being treated as reliable.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Intended complexity:** A normal character-by-character comparison is O(total characters examined) time and O(1) extra space. The current code has undefined behavior because of `small`.
 
-<!-- LC-SYNC:PERSONAL:END -->
+<!-- LC-SYNC:EXPLANATION:END -->
