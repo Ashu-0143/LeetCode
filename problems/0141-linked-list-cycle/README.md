@@ -77,20 +77,21 @@ Return `true`* if there is a cycle in the linked list*. Otherwise, return `fals
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This function uses Floyd's slow-and-fast pointer method to detect whether a linked list loops back to an earlier node.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm
+1. If `head` is `NULL`, the list is empty, so it cannot contain a cycle.
+2. Both `slow` and `fast` start at the head.
+3. Before moving, the code checks whether the required next pointers exist. If the fast pointer cannot safely move two nodes, the list has reached its end and there is no cycle.
+4. `slow` moves one node; `fast` moves two nodes.
+5. If they point to the same node, the fast pointer has caught the slow pointer inside a cycle, so the function returns true.
+6. If the loop ends, it returns false.
 
-### Review notes
+**Example:** In `1 → 2 → 3 → 2 ...`, the fast pointer eventually meets the slow pointer, showing that the list loops.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(1) extra space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+<!-- LC-SYNC:EXPLANATION:END -->
