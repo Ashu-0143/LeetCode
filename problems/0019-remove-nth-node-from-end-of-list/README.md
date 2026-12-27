@@ -67,20 +67,21 @@ Given the `head` of a linked list, remove the `n^th` node from the end of the li
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This Python solution uses recursion to reach the end of the linked list, then processes nodes while recursive calls return.
 
-- **Accepted language:** Python3
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Linked List, Two Pointers
+1. `loop` calls itself with `node.next` until it reaches `None`.
+2. While returning, it increments global counter `i`. The last node is counted first, then the previous node, and so on.
+3. When `i - 1 == n`, it skips the next node with `node.next = node.next.next`.
+4. If the final count equals `n`, the removed node was the head, so `removeNthFromEnd` returns `head.next`. Otherwise it returns the original head.
 
-### Review notes
+**Example:** For `1 → 2 → 3 → 4 → 5` and `n = 2`, the link is changed to skip node `4`, leaving `1 → 2 → 3 → 5`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(L) time and O(L) recursion-stack space for L nodes.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The counters `c` and `i` are global. This relies on resetting them before each call and is not safe for simultaneous calls.
+
+<!-- LC-SYNC:EXPLANATION:END -->
