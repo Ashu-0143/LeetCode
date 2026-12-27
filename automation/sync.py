@@ -361,6 +361,24 @@ def _process_submission(
         return False
 
 
+def regenerate_problem_readmes(dry_run: bool) -> None:
+    """Refresh every existing problem README, including older starter sections."""
+    refreshed = 0
+    for meta in storage.iter_problem_meta():
+        number, slug = meta.get("number"), meta.get("slug")
+        if not number or not slug:
+            continue
+        problem_path = storage.problem_dir(number, slug)
+        if not problem_path.is_dir():
+            continue
+        if dry_run:
+            log.info("[dry-run] would refresh %s", problem_path.relative_to(config.REPO_ROOT))
+        else:
+            docgen.write_problem_readme(problem_path, meta)
+        refreshed += 1
+    log.info("Problem documentation refreshed: %d", refreshed)
+
+
 def regenerate_dashboard(index: dict, dry_run: bool) -> None:
     problem_metas = list(storage.iter_problem_meta())
     computed_stats = stats_mod.compute_stats(index, problem_metas)
@@ -447,6 +465,7 @@ def run(args: argparse.Namespace) -> int:
         index["last_synced_timestamp"] = max_ts_seen
         storage.save_index(index)
 
+    regenerate_problem_readmes(args.dry_run)
     regenerate_dashboard(index, args.dry_run)
 
     print(summary.report())
