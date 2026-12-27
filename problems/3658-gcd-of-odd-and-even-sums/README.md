@@ -66,20 +66,18 @@ Hence, `GCD(sumOdd, sumEven) = GCD(25, 30) = 5`.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This problem folder contains a Python and a C implementation.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Math, Number Theory
+**Python (`solution.py`):** The method returns `n` directly. This uses the mathematical result that the sum of the first n odd numbers is `n²`, and the sum of the first n even numbers is `n(n + 1)`. Their greatest common divisor is `n`.
 
-### Review notes
+**C (`solution.c`):** The code builds the odd-number sum by adding `1, 3, 5, ...` for n iterations. It then adds n to that sum to form the even-number sum. `maxi` stores the larger and smaller values in global variables, and `gcd` is intended to apply Euclid's algorithm using remainders.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Important C code issue:** `gcd` recursively calculates `val = gcd(second, remainder)` but then returns `remainder` instead of `val`. When the remainder is zero, it also returns zero. Therefore this C implementation does not correctly return the GCD. The Python implementation returns the expected mathematical result.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Complexity:** Python version is O(1) time and O(1) space. The C sum-building loop is O(n), with the intended Euclidean GCD step O(log n).
+
+<!-- LC-SYNC:EXPLANATION:END -->
