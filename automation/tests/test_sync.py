@@ -154,7 +154,7 @@ class TestStreak(unittest.TestCase):
         self.assertEqual(result["current_streak"], 1)
 
 
-class TestDocgenPersonalContentPreservation(unittest.TestCase):
+class TestDocgenExplanationPreservation(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp, ignore_errors=True)
@@ -179,29 +179,29 @@ class TestDocgenPersonalContentPreservation(unittest.TestCase):
         base.update(overrides)
         return base
 
-    def test_first_generation_creates_populated_solution_reference(self):
+    def test_first_generation_creates_explanation_section_not_personal_notes(self):
         content = docgen.render_problem_readme(self._meta(), existing_content=None)
         self.assertIn(config.AUTO_START, content)
-        self.assertIn(config.PERSONAL_START, content)
-        self.assertIn("Solution reference", content)
-        self.assertIn("Accepted language", content)
+        self.assertIn("How the solution works", content)
+        self.assertIn("LC-SYNC:EXPLANATION:START", content)
+        self.assertNotIn("PERSONAL", content)
         self.assertNotIn("write this yourself", content)
+        self.assertNotIn("personal notes", content.lower())
 
-    def test_personal_content_survives_regeneration(self):
+    def test_reviewed_explanation_survives_regeneration(self):
         first = docgen.render_problem_readme(self._meta(), existing_content=None)
         edited = first.replace(
-            "- Check the constraints and edge cases in the problem statement.",
-            "I used a hash map to store complements. Learned to watch for duplicate values.",
+            "_A code walkthrough will be added after reviewing the submitted implementation. This section is not a personal-notes field._",
+            "The code checks each pair and returns the matching indexes.",
         )
-        # Simulate a new submission changing the AUTO block on next sync.
         new_meta = self._meta()
         new_meta["submissions"].append(
             {"id": "3", "timestamp": 3000, "status": "Accepted", "lang": "java",
              "runtime": "3 ms", "memory": "40 MB", "code_saved": True}
         )
         regenerated = docgen.render_problem_readme(new_meta, existing_content=edited)
-        self.assertIn("I used a hash map to store complements.", regenerated)
-        self.assertIn("Java", regenerated)  # AUTO block picked up the new submission
+        self.assertIn("The code checks each pair and returns the matching indexes.", regenerated)
+        self.assertIn("Java", regenerated)
 
     def test_latest_submission_identified(self):
         content = docgen.render_problem_readme(self._meta(), existing_content=None)
