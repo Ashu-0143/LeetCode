@@ -65,20 +65,23 @@ This is the base case.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The class builds the first 30 Count-and-Say strings once.
 
-- **Accepted language:** Python3
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** String
+1. `ans` starts with `"1"`, the first term.
+2. For each next term, `prev` is the previous string and `curr` stores the new one.
+3. The inner loop counts consecutive identical characters using `count`.
+4. It appends the count as text, followed by the repeated character. For example, `"111"` becomes `"31"` (three 1s).
+5. It joins `curr` into a string and appends it to `ans`.
+6. `countAndSay(n)` returns `ans[n - 1]` because list indexes start at zero.
 
-### Review notes
+**Example:** The sequence begins `1`, `11`, `21`, `1211`, `111221`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** Work is proportional to the combined lengths of the generated terms. After initialization, retrieving a term is O(1).
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The generation loop is in the class body, so it runs when Python defines the class, not on every method call.
+
+<!-- LC-SYNC:EXPLANATION:END -->
