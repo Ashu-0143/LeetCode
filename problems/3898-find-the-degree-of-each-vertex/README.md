@@ -88,20 +88,21 @@ There is only one vertex and it has no edges connected to it. Thus, the answer i
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The method treats `m` as an adjacency matrix and calculates the degree of every vertex by adding the values in each row.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Array, Graph Theory, Matrix
+1. `enumerate(m)` gives both the row index `i` and the row itself `j`.
+2. `sum(j)` adds the entries in that row. In an unweighted adjacency matrix, each 1 represents an edge connected to that vertex.
+3. The code replaces `m[i]` with that row sum.
+4. After all rows are processed, `m` contains the degree of each vertex and is returned.
 
-### Review notes
+**Example:** For `[[0,1,1],[1,0,0],[1,0,0]]`, the row sums are `[2,1,1]`, so those are the vertex degrees.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(V²) time for a V × V matrix and O(1) extra space beyond the returned/mutated matrix.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The function modifies the input matrix in place; after the call, the original adjacency rows have been replaced by degree values.
+
+<!-- LC-SYNC:EXPLANATION:END -->
