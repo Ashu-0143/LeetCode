@@ -179,16 +179,18 @@ class TestDocgenPersonalContentPreservation(unittest.TestCase):
         base.update(overrides)
         return base
 
-    def test_first_generation_creates_template_personal_section(self):
+    def test_first_generation_creates_populated_solution_reference(self):
         content = docgen.render_problem_readme(self._meta(), existing_content=None)
         self.assertIn(config.AUTO_START, content)
         self.assertIn(config.PERSONAL_START, content)
-        self.assertIn("My Approach", content)
+        self.assertIn("Solution reference", content)
+        self.assertIn("Accepted language", content)
+        self.assertNotIn("write this yourself", content)
 
     def test_personal_content_survives_regeneration(self):
         first = docgen.render_problem_readme(self._meta(), existing_content=None)
         edited = first.replace(
-            "_How I personally solved it — write this yourself._",
+            "- Check the constraints and edge cases in the problem statement.",
             "I used a hash map to store complements. Learned to watch for duplicate values.",
         )
         # Simulate a new submission changing the AUTO block on next sync.
@@ -199,7 +201,7 @@ class TestDocgenPersonalContentPreservation(unittest.TestCase):
         )
         regenerated = docgen.render_problem_readme(new_meta, existing_content=edited)
         self.assertIn("I used a hash map to store complements.", regenerated)
-        self.assertIn("java" if False else "Java", regenerated)  # AUTO block picked up the new submission
+        self.assertIn("Java", regenerated)  # AUTO block picked up the new submission
 
     def test_latest_submission_identified(self):
         content = docgen.render_problem_readme(self._meta(), existing_content=None)
