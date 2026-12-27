@@ -77,20 +77,22 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+Because the input is sorted, duplicate values are adjacent. The solution uses two indexes.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array, Two Pointers
+1. `j` marks the position of the last unique value kept at the front. It starts at index 0.
+2. `i` scans the remaining array.
+3. If `nums[i]` is greater than `nums[j]`, it is a new value. The code advances `j` and copies that value into `nums[j]`.
+4. If the values are equal, it skips the duplicate.
+5. It returns `j + 1`, the count of unique values stored at the beginning.
 
-### Review notes
+**Example:** `[1, 1, 2, 2, 3]` becomes `[1, 2, 3, 2, 3]` in memory, and the function returns `3`. Only the first three positions are part of the result.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(1) extra space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The problem constraints guarantee at least one element.
+
+<!-- LC-SYNC:EXPLANATION:END -->
