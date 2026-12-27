@@ -72,20 +72,22 @@ Kid 1 will always have the greatest number of candies, even if a different kid i
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function returns a boolean array showing which children could have the greatest number of candies after receiving all the extra candies.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array
+1. It allocates a boolean result array with one entry per child.
+2. The first loop finds the current maximum candy count and stores it in `high`.
+3. The second loop calculates `candies[i] + extraCandies` for each child.
+4. If that value is at least `high`, it stores `true`; otherwise it stores `false`.
+5. It sets `*returnSize` to the number of children and returns the result array.
 
-### Review notes
+**Example:** If the current maximum is 5 and a child has 3 candies with 2 extra, that child can reach 5, so the corresponding result is true.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time for the two passes and O(n) space for the returned boolean array.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** `high` starts at zero, which is suitable for the non-negative candy counts in the problem.
+
+<!-- LC-SYNC:EXPLANATION:END -->
