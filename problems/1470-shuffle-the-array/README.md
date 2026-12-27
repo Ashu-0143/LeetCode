@@ -78,20 +78,18 @@ Given the array `nums` consisting of `2n` elements in the form `[x_1,x_2,...,x_n
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function creates a new array by interleaving the two halves of the input. The first half is `x1, x2, ...`, and the second half is `y1, y2, ...`.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Array
+The loop uses `j` to read from the first half and `n` to read from the second half. It writes one value from each half into consecutive output positions. The code increments `i` inside the loop body as well as in the `for` update, so each iteration fills two output slots. It also increments `n` as it consumes the second half.
 
-### Review notes
+**Example:** `[2,5,1,3,4,7]` with `n = 3` becomes `[2,3,5,4,1,7]`.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(n) space for the returned array.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The index manipulation is compact but difficult to read. Separate output and input indexes would make the same operation clearer.
+
+<!-- LC-SYNC:EXPLANATION:END -->
