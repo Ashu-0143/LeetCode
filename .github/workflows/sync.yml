@@ -43,6 +43,9 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r automation/requirements.txt
+      - name: Run offline tests
+        run: python -m unittest discover -s automation/tests -v
+
       - name: Run sync
         id: sync
         env:
