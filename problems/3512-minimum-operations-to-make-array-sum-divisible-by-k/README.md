@@ -77,20 +77,16 @@ Return the **minimum** number of operations required to make the sum of the arra
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function adds every number in `nums` to get the total sum `s`, then returns `s % k`.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Array, Math
+The idea is that one allowed operation reduces the total sum by 1. The remainder tells how many reductions are needed to reach the nearest lower multiple of `k`. For example, if the sum is 17 and `k` is 5, the remainder is 2, so two operations reduce the sum to 15.
 
-### Review notes
+**Complexity:** O(n) time for the single pass through the array and O(1) extra space.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Code note:** The implementation assumes `k` is positive, as specified by the problem.
 
-<!-- LC-SYNC:PERSONAL:END -->
+<!-- LC-SYNC:EXPLANATION:END -->
