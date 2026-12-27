@@ -86,3 +86,24 @@ This C solution reverses a singly linked list recursively. The global pointer `t
 **Code note:** `temp2` is global, so the function is not reentrant or safe for concurrent calls.
 
 <!-- LC-SYNC:EXPLANATION:END -->
+
+<!-- LC-SYNC:EXPLANATION:START -->
+
+## How the solution works
+
+This C solution reverses a singly linked list recursively. The global pointer `temp2` remembers the original tail, which becomes the new head.
+
+1. `reverseList` immediately returns if the list is empty or has one node.
+2. Otherwise it calls `reverse(head, head->next)`.
+3. `reverse` calls itself with the next node until it reaches the original tail.
+4. At the tail, it stores that node in `temp2`.
+5. As recursive calls return, each node changes its `next` pointer to point to the node before it (`temp->next = head`).
+6. `reverseList` then sets the original head's `next` to `NULL`, making it the new tail, and returns `temp2` as the new head.
+
+**Example:** `1 → 2 → 3 → NULL` becomes `3 → 2 → 1 → NULL`.
+
+**Complexity:** O(n) time and O(n) recursion-stack space.
+
+**Code note:** `temp2` is global, so the function is not reentrant or safe for concurrent calls.
+
+<!-- LC-SYNC:EXPLANATION:END -->
