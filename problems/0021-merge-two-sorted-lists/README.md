@@ -67,20 +67,18 @@ Return *the head of the merged linked list*.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This implementation inserts values from `list2` into the sorted `list1`, one at a time.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Linked List, Recursion
+**Helper `append(lst2, lst1)`:** It creates a new node containing `lst2->val`. If the value is smaller than the first node, it inserts it before the head. Otherwise it walks through `list1` with `prev` and `head`, looking for neighboring values where `prev->val <= newNode->val <= head->val`. It inserts between them, or attaches the node at the tail if it reaches the end.
 
-### Review notes
+**Main function:** It handles either list being empty, then visits each node in `list2`, calls `append` to insert that value into `list1`, and returns the updated head.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** Worst-case O(m × (n + m)) time for list lengths n and m, because each insertion can scan the growing first list. It allocates a new node for each value from the second list.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** This is a learning implementation. It prints debugging messages, allocates some unused nodes, and copies values into new nodes rather than reusing the original nodes.
+
+<!-- LC-SYNC:EXPLANATION:END -->
