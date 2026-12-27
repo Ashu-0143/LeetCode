@@ -1,5 +1,5 @@
 {
-  "last_synced_timestamp": 1798345145,
+  "last_synced_timestamp": 1798356492,
   "submissions": {
     "2106264835": {
       "lang": "python",
@@ -552,6 +552,18 @@
       "problem_slug": "traffic-signal-color",
       "status": "Accepted",
       "timestamp": 1798345145
+    },
+    "2225747506": {
+      "lang": "python",
+      "problem_slug": "remove-nth-node-from-end-of-list",
+      "status": "Accepted",
+      "timestamp": 1798355953
+    },
+    "2225753260": {
+      "lang": "python3",
+      "problem_slug": "remove-nth-node-from-end-of-list",
+      "status": "Accepted",
+      "timestamp": 1798356492
     }
   }
 }
