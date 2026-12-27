@@ -67,20 +67,22 @@ Return an integer denoting the **maximum** number of substrings you can split `s
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function counts how many different lowercase letters appear in the input string.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Hash Table, String
+1. `a[26]` is a 26-element array initialized to zero. Each slot records whether a letter has already appeared.
+2. The loop reads the string one character at a time until the null terminator.
+3. `s[i] % 26` maps each lowercase English letter to a slot from 0 to 25. If that slot is still zero, the code marks it as seen and increments `c`.
+4. If the letter was already seen, it does not increase the count again.
+5. The function returns `c`, the number of distinct letters.
 
-### Review notes
+**Example:** For `"abac"`, the first `a`, `b`, and `c` each increase the count; the second `a` is ignored. The result is 3.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(1) extra space (the fixed 26-element array).
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** The `% 26` mapping works as a one-to-one mapping for lowercase ASCII letters. It would not be a safe general mapping for arbitrary character sets.
+
+<!-- LC-SYNC:EXPLANATION:END -->
