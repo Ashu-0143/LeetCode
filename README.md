@@ -6,43 +6,45 @@ An automatically maintained archive of my LeetCode solutions, synced automatical
 
 ## 📊 LeetCode Dashboard
 
-_Last synced: 2026-12-27 03:25 IST_
+_Last synced: 2026-12-27 11:21 IST_
 
 ### Overall Progress
 
 | Metric | Count |
 | --- | --- |
-| Unique problems solved | **25** |
-| Total submissions | 90 |
-| Accepted submissions | 45 |
+| Unique problems solved | **27** |
+| Total submissions | 92 |
+| Accepted submissions | 47 |
 | Failed submissions | 45 |
 
 ### Difficulty
 
 | Difficulty | Solved | % | |
 | --- | --- | --- | --- |
-| Easy | 21 | 84.0% | `█████████████████░░░` |
-| Medium | 4 | 16.0% | `███░░░░░░░░░░░░░░░░░` |
+| Easy | 22 | 81.5% | `████████████████░░░░` |
+| Medium | 5 | 18.5% | `████░░░░░░░░░░░░░░░░` |
 | Hard | 0 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 
 ### Languages
 
 | Language | Solved | % |
 | --- | --- | --- |
-| C | 18 | 72.0% |
-| Python | 5 | 20.0% |
-| Python3 | 1 | 4.0% |
-| Bash | 1 | 4.0% |
+| C | 18 | 66.7% |
+| Python | 6 | 22.2% |
+| Python3 | 2 | 7.4% |
+| Bash | 1 | 3.7% |
 
 ### Streak
 
-🔥 **Current streak:** 0 day(s)  
+🔥 **Current streak:** 1 day(s)  
 🏆 **Longest streak:** 4 day(s)
 
 ### Recent Problems
 
 | Problem | Difficulty | Language | Status | Date |
 | --- | --- | --- | --- | --- |
+| [Traffic Signal Color](problems/3894-traffic-signal-color/) | Easy | Python | Accepted | Dec 27, 2026 |
+| [Count and Say](problems/0038-count-and-say/) | Medium | Python3 | Accepted | Dec 27, 2026 |
 | [Reverse Integer](problems/0007-reverse-integer/) | Medium | Python3 | Accepted | Dec 25, 2026 |
 | [Bulb Switcher](problems/0319-bulb-switcher/) | Medium | Python | Accepted | Dec 24, 2026 |
 | [Find the Degree of Each Vertex](problems/3898-find-the-degree-of-each-vertex/) | Easy | Python | Accepted | Sep 20, 2026 |
@@ -51,14 +53,12 @@ _Last synced: 2026-12-27 03:25 IST_
 | [GCD of Odd and Even Sums](problems/3658-gcd-of-odd-and-even-sums/) | Easy | Python | Accepted | Sep 20, 2026 |
 | [Reverse Linked List](problems/0206-reverse-linked-list/) | Easy | C | Accepted | Sep 16, 2026 |
 | [Maximum Substrings With Distinct Start](problems/3760-maximum-substrings-with-distinct-start/) | Medium | C | Accepted | Sep 13, 2026 |
-| [Rotate Image](problems/0048-rotate-image/) | Medium | C | Accepted | Sep 12, 2026 |
-| [Remove Duplicates from Sorted Array](problems/0026-remove-duplicates-from-sorted-array/) | Easy | C | Accepted | Sep 03, 2026 |
 
 ### Weekly / Monthly / Yearly Progress
 
-- This week: **2** unique problem(s) solved
-- This month: **2** unique problem(s) solved
-- This year: **25** unique problem(s) solved
+- This week: **4** unique problem(s) solved
+- This month: **4** unique problem(s) solved
+- This year: **27** unique problem(s) solved
 
 ### Monthly Activity
 
@@ -66,6 +66,6 @@ _Last synced: 2026-12-27 03:25 IST_
 
 ### Topics
 
-Array (11), Math (10), Hash Table (6), String (5), Linked List (3), Recursion (3), Two Pointers (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Trie (1), Stack (1)
+Array (11), Math (11), String (7), Hash Table (6), Linked List (3), Recursion (3), Two Pointers (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Trie (1), Stack (1)
 
 <!-- LC-SYNC:README-AUTO:END -->

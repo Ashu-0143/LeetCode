@@ -1,0 +1,27 @@
+{
+  "content_fetched": true,
+  "content_markdown": "You are given an integer `timer` representing the remaining time (in seconds) on a traffic signal.\n\nThe signal follows these rules:\n\n- If `timer == 0`, the signal is `\"Green\"`\n\n- If `timer == 30`, the signal is `\"Orange\"`\n\n- If `30 < timer <= 90`, the signal is `\"Red\"`\n\nReturn the current state of the signal. If none of the above conditions are met, return `\"Invalid\"`.\n\n \n\n**Example 1:**\n\n**Input:** timer = 60\n\n**Output:** \"Red\"\n\n**Explanation:**\n\nSince `timer = 60`, and `30 < timer <= 90`, the answer is `\"Red\"`.\n\n**Example 2:**\n\n**Input:** timer = 5\n\n**Output:** \"Invalid\"\n\n**Explanation:**\n\nSince `timer = 5`, it does not satisfy any of the given conditions, the answer is `\"Invalid\"`.\n\n \n\n**Constraints:**\n\n- `0 <= timer <= 1000`",
+  "content_unavailable_reason": null,
+  "difficulty": "Easy",
+  "last_synced_at": "2026-12-27T05:51:58.704816+00:00",
+  "number": "3894",
+  "slug": "traffic-signal-color",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2225642230",
+      "lang": "python",
+      "memory": "12.1 MB",
+      "runtime": "0 ms",
+      "status": "Accepted",
+      "timestamp": 1798345145
+    }
+  ],
+  "title": "Traffic Signal Color",
+  "topics": [
+    "Math",
+    "String",
+    "Simulation"
+  ],
+  "url": "https://leetcode.com/problems/traffic-signal-color/"
+}
