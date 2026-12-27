@@ -67,20 +67,22 @@ An integer `n` is a power of two, if there exists an integer `x` such that `n ==
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function checks whether `n` is a power of two.
 
-- **Accepted language:** C
-- **Solution file:** [solution.c](solution.c)
-- **LeetCode topics:** Math, Bit Manipulation, Recursion
+1. It immediately accepts 1 and 2.
+2. It rejects odd values other than 1, because larger powers of two are even.
+3. It also rejects values whose half is odd.
+4. For the remaining values, it tests `pow(2, i)` for increasing `i` until the value matches `n` or the loop ends.
+5. It returns true when a match is found, otherwise false.
 
-### Review notes
+**Example:** For 16, it finds `2⁴ = 16`; for 12, no tested power matches.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(log n) loop iterations and O(1) extra space.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** `pow` uses floating-point arithmetic. For integer checks, `n > 0 && (n & (n - 1)) == 0` is simpler and avoids floating-point comparison.
+
+<!-- LC-SYNC:EXPLANATION:END -->
