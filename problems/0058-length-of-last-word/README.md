@@ -64,20 +64,21 @@ A **word** is a maximal substring consisting of non-space characters only.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The function finds the last word by using Python string operations in one expression.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** String
+1. `strip()` removes spaces from the beginning and end of the sentence.
+2. `split(' ')` divides the remaining text wherever there is a space.
+3. `[-1]` selects the final piece, which is the last word.
+4. `len(...)` returns the number of characters in that word.
 
-### Review notes
+**Example:** `"Hello World   "` becomes `"Hello World"` after `strip()`, and the last piece is `"World"`, whose length is 5.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Complexity:** O(n) time and O(n) extra space because the string is stripped and split into a list.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Code note:** This works for the problem's space-separated English words. Multiple spaces between words create empty list elements, but the final element is still the last word after the trailing spaces are stripped.
+
+<!-- LC-SYNC:EXPLANATION:END -->
