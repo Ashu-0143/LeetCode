@@ -65,20 +65,20 @@ So you should return 1 because there is only one bulb is on.
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+The active solution uses the fact that only bulbs in perfect-square positions remain on.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Math, Brainteaser
+A bulb is toggled once for every divisor of its position. Divisors normally come in pairs, so the bulb is toggled an even number of times and ends off. A perfect square has one unpaired divisor (for example, 3 pairs with itself for position 9), so it is toggled an odd number of times and stays on.
 
-### Review notes
+The loop counts integers `i` while `i * i <= n`. Each valid `i` represents one square position, so the count is the answer.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Example:** For `n = 10`, square positions are 1, 4, and 9; the function returns 3.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Complexity:** O(√n) time and O(1) extra space.
+
+**Code note:** The commented-out code simulates every toggle directly. The active square-counting version is much faster.
+
+<!-- LC-SYNC:EXPLANATION:END -->
