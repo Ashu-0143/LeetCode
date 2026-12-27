@@ -61,20 +61,20 @@ Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` othe
 
 <!-- LC-SYNC:AUTO-GENERATED:END -->
 
-<!-- LC-SYNC:PERSONAL:START — write freely below, this section is never touched by sync -->
+<!-- LC-SYNC:EXPLANATION:START -->
 
-## Solution reference
+## How the solution works
 
-This section is generated from recorded submissions. It describes the files and concepts available in this repository without guessing at the author's personal reasoning.
+This folder contains C and Python versions.
 
-- **Accepted language:** Python
-- **Solution file:** [solution.py](solution.py)
-- **LeetCode topics:** Math
+**C (`solution.c`):** `snprintf` converts the number into text. Two indexes, `start` and `end`, move toward the center while swapping characters. `atoi` converts the reversed text back to an integer, and the function compares it with the original number. The unused `str2` array has no effect.
 
-### Review notes
+**Python (`solution.py`):** It converts `x` to text, reverses the text with `[::-1]`, and compares the two strings.
 
-- Check the constraints and edge cases in the problem statement.
-- Read the linked implementation to see how the recorded solution handles the problem.
-- Work out time and space complexity from the actual implementation before treating it as an optimized approach.
+**Example:** `121` reads the same in both directions, so the result is true; `123` returns false.
 
-<!-- LC-SYNC:PERSONAL:END -->
+**Complexity:** O(d) time and O(d) extra space for d digits.
+
+**Code note:** In C, a negative sign moves to the end of the reversed string; `atoi` then produces a value that does not equal the original negative number, so negative inputs correctly return false.
+
+<!-- LC-SYNC:EXPLANATION:END -->
