@@ -85,3 +85,17 @@ The class builds the first 30 Count-and-Say strings once.
 **Code note:** The generation loop is in the class body, so it runs when Python defines the class, not on every method call.
 
 <!-- LC-SYNC:EXPLANATION:END -->
+
+<!-- LC-SYNC:EXPLANATION:START -->
+
+## How the solution works
+
+The class builds the first 30 Count-and-Say strings once. `ans` starts with `"1"`. For each next term, the code scans the previous string, counts each run of identical adjacent characters, and appends the count followed by that character. For example, `"111"` becomes `"31"` (three 1s). The joined result is appended to `ans`. `countAndSay(n)` returns `ans[n - 1]` because Python indexes start at zero.
+
+**Example:** The sequence begins `1`, `11`, `21`, `1211`, `111221`.
+
+**Complexity:** Work is proportional to the combined lengths of the generated terms. Retrieving a precomputed term is O(1).
+
+**Code note:** The generation loop is in the class body, so it runs when Python defines the class.
+
+<!-- LC-SYNC:EXPLANATION:END -->
