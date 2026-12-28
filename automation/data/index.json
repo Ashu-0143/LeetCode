@@ -1,5 +1,5 @@
 {
-  "last_synced_timestamp": 1798356492,
+  "last_synced_timestamp": 1798437862,
   "submissions": {
     "2106264835": {
       "lang": "python",
@@ -564,6 +564,12 @@
       "problem_slug": "remove-nth-node-from-end-of-list",
       "status": "Accepted",
       "timestamp": 1798356492
+    },
+    "2226375320": {
+      "lang": "python3",
+      "problem_slug": "sort-list",
+      "status": "Accepted",
+      "timestamp": 1798437862
     }
   }
 }
