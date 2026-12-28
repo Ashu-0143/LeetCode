@@ -1,0 +1,52 @@
+{
+  "content_fetched": true,
+  "content_markdown": "Given a binary array `nums`, return *the maximum number of consecutive *`1`*'s in the array*.\n\n \n\n**Example 1:**\n\n```\n\n**Input:** nums = [1,1,0,1,1,1]\n**Output:** 3\n**Explanation:** The first two digits or the last three digits are consecutive 1s. The maximum number of consecutive 1s is 3.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** nums = [1,0,1,1,0,1]\n**Output:** 2\n\n```\n\n \n\n**Constraints:**\n\n- `1 <= nums.length <= 10^5`\n\n- `nums[i]` is either `0` or `1`.",
+  "content_unavailable_reason": null,
+  "difficulty": "Easy",
+  "last_synced_at": "2026-12-28T22:33:06.568690+00:00",
+  "number": "485",
+  "slug": "max-consecutive-ones",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2226718677",
+      "lang": "python3",
+      "memory": "N/A",
+      "runtime": "N/A",
+      "status": "Wrong Answer",
+      "timestamp": 1798469255
+    },
+    {
+      "code_saved": true,
+      "id": "2226739045",
+      "lang": "python3",
+      "memory": "N/A",
+      "runtime": "N/A",
+      "status": "Wrong Answer",
+      "timestamp": 1798470906
+    },
+    {
+      "code_saved": true,
+      "id": "2226740467",
+      "lang": "python3",
+      "memory": "N/A",
+      "runtime": "N/A",
+      "status": "Wrong Answer",
+      "timestamp": 1798471024
+    },
+    {
+      "code_saved": true,
+      "id": "2226747226",
+      "lang": "python3",
+      "memory": "21.9 MB",
+      "runtime": "11 ms",
+      "status": "Accepted",
+      "timestamp": 1798471560
+    }
+  ],
+  "title": "Max Consecutive Ones",
+  "topics": [
+    "Array"
+  ],
+  "url": "https://leetcode.com/problems/max-consecutive-ones/"
+}

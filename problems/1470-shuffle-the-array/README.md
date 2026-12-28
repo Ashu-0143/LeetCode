@@ -5,7 +5,7 @@
 **Difficulty:** Easy  |  **LeetCode:** [shuffle-the-array](https://leetcode.com/problems/shuffle-the-array/)
 **Topics:** Array
 
-**Latest submission:** ✅ Accepted in C — see [solution.c](solution.c)
+**Latest submission:** ✅ Accepted in Python3 — see [solution.py](solution.py)
 
 ## Problem Statement
 
@@ -73,6 +73,7 @@ Given the array `nums` consisting of `2n` elements in the form `[x_1,x_2,...,x_n
 
 | Date | Status | Language | Runtime | Memory | Code |
 | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 14:36 UTC | ✅ Accepted | Python3 | 66 ms | 19.3 MB | [view](submissions/1798468576_Accepted_2226710531.py) |
 | 2026-09-03 02:06 UTC | ✅ Accepted | C | 8 ms | 12.4 MB | [view](submissions/1788401217_Accepted_2129068208.c) |
 | 2026-09-03 02:06 UTC | ✅ Accepted | C | 16 ms | 12.3 MB | [view](submissions/1788401186_Accepted_2129067983.c) |
 

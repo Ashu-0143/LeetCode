@@ -1,5 +1,5 @@
 {
-  "last_synced_timestamp": 1798437862,
+  "last_synced_timestamp": 1798471560,
   "submissions": {
     "2106264835": {
       "lang": "python",
@@ -570,6 +570,42 @@
       "problem_slug": "sort-list",
       "status": "Accepted",
       "timestamp": 1798437862
+    },
+    "2226706778": {
+      "lang": "python3",
+      "problem_slug": "concatenation-of-array",
+      "status": "Accepted",
+      "timestamp": 1798468265
+    },
+    "2226710531": {
+      "lang": "python3",
+      "problem_slug": "shuffle-the-array",
+      "status": "Accepted",
+      "timestamp": 1798468576
+    },
+    "2226718677": {
+      "lang": "python3",
+      "problem_slug": "max-consecutive-ones",
+      "status": "Wrong Answer",
+      "timestamp": 1798469255
+    },
+    "2226739045": {
+      "lang": "python3",
+      "problem_slug": "max-consecutive-ones",
+      "status": "Wrong Answer",
+      "timestamp": 1798470906
+    },
+    "2226740467": {
+      "lang": "python3",
+      "problem_slug": "max-consecutive-ones",
+      "status": "Wrong Answer",
+      "timestamp": 1798471024
+    },
+    "2226747226": {
+      "lang": "python3",
+      "problem_slug": "max-consecutive-ones",
+      "status": "Accepted",
+      "timestamp": 1798471560
     }
   }
 }
