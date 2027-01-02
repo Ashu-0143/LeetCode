@@ -1,5 +1,5 @@
 {
-  "last_synced_timestamp": 1798471560,
+  "last_synced_timestamp": 1798862277,
   "submissions": {
     "2106264835": {
       "lang": "python",
@@ -606,6 +606,18 @@
       "problem_slug": "max-consecutive-ones",
       "status": "Accepted",
       "timestamp": 1798471560
+    },
+    "2229898503": {
+      "lang": "python3",
+      "problem_slug": "kth-distinct-string-in-an-array",
+      "status": "Accepted",
+      "timestamp": 1798862257
+    },
+    "2229898662": {
+      "lang": "python3",
+      "problem_slug": "kth-distinct-string-in-an-array",
+      "status": "Accepted",
+      "timestamp": 1798862277
     }
   }
 }

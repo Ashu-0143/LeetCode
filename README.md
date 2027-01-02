@@ -6,43 +6,44 @@ An automatically maintained archive of my LeetCode solutions, synced automatical
 
 ## 📊 LeetCode Dashboard
 
-_Last synced: 2027-01-02 01:25 IST_
+_Last synced: 2027-01-02 12:01 IST_
 
 ### Overall Progress
 
 | Metric | Count |
 | --- | --- |
-| Unique problems solved | **31** |
-| Total submissions | 101 |
-| Accepted submissions | 53 |
+| Unique problems solved | **32** |
+| Total submissions | 103 |
+| Accepted submissions | 55 |
 | Failed submissions | 48 |
 
 ### Difficulty
 
 | Difficulty | Solved | % | |
 | --- | --- | --- | --- |
-| Easy | 24 | 77.4% | `███████████████░░░░░` |
-| Medium | 7 | 22.6% | `█████░░░░░░░░░░░░░░░` |
+| Easy | 25 | 78.1% | `████████████████░░░░` |
+| Medium | 7 | 21.9% | `████░░░░░░░░░░░░░░░░` |
 | Hard | 0 | 0.0% | `░░░░░░░░░░░░░░░░░░░░` |
 
 ### Languages
 
 | Language | Solved | % |
 | --- | --- | --- |
-| C | 18 | 58.1% |
-| Python | 7 | 22.6% |
-| Python3 | 5 | 16.1% |
-| Bash | 1 | 3.2% |
+| C | 18 | 56.2% |
+| Python | 7 | 21.9% |
+| Python3 | 6 | 18.8% |
+| Bash | 1 | 3.1% |
 
 ### Streak
 
-🔥 **Current streak:** 0 day(s)  
+🔥 **Current streak:** 1 day(s)  
 🏆 **Longest streak:** 4 day(s)
 
 ### Recent Problems
 
 | Problem | Difficulty | Language | Status | Date |
 | --- | --- | --- | --- | --- |
+| [Kth Distinct String in an Array](problems/2053-kth-distinct-string-in-an-array/) | Easy | Python3 | Accepted | Jan 02, 2027 |
 | [Max Consecutive Ones](problems/0485-max-consecutive-ones/) | Easy | Python3 | Accepted | Dec 28, 2026 |
 | [Shuffle the Array](problems/1470-shuffle-the-array/) | Easy | Python3 | Accepted | Dec 28, 2026 |
 | [Concatenation of Array](problems/1929-concatenation-of-array/) | Easy | Python3 | Accepted | Dec 28, 2026 |
@@ -52,13 +53,12 @@ _Last synced: 2027-01-02 01:25 IST_
 | [Count and Say](problems/0038-count-and-say/) | Medium | Python3 | Accepted | Dec 27, 2026 |
 | [Reverse Integer](problems/0007-reverse-integer/) | Medium | Python3 | Accepted | Dec 25, 2026 |
 | [Bulb Switcher](problems/0319-bulb-switcher/) | Medium | Python | Accepted | Dec 24, 2026 |
-| [Find the Degree of Each Vertex](problems/3898-find-the-degree-of-each-vertex/) | Easy | Python | Accepted | Sep 20, 2026 |
 
 ### Weekly / Monthly / Yearly Progress
 
-- This week: **3** unique problem(s) solved
-- This month: **0** unique problem(s) solved
-- This year: **0** unique problem(s) solved
+- This week: **4** unique problem(s) solved
+- This month: **1** unique problem(s) solved
+- This year: **1** unique problem(s) solved
 
 ### Monthly Activity
 
@@ -66,6 +66,6 @@ _Last synced: 2027-01-02 01:25 IST_
 
 ### Topics
 
-Array (13), Math (11), String (7), Hash Table (6), Linked List (5), Two Pointers (5), Recursion (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Sorting (2), Simulation (2)
+Array (14), Math (11), String (8), Hash Table (7), Linked List (5), Two Pointers (5), Recursion (3), Matrix (2), Bit Manipulation (2), Floyd's Cycle Finding Algorithm (2), Sorting (2), Simulation (2)
 
 <!-- LC-SYNC:README-AUTO:END -->

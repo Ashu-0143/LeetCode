@@ -1,0 +1,37 @@
+{
+  "content_fetched": true,
+  "content_markdown": "A **distinct string** is a string that is present only **once** in an array.\n\nGiven an array of strings `arr`, and an integer `k`, return *the *`k^th`* **distinct string** present in *`arr`. If there are **fewer** than `k` distinct strings, return *an **empty string ***`\"\"`.\n\nNote that the strings are considered in the **order in which they appear** in the array.\n\n \n\n**Example 1:**\n\n```\n\n**Input:** arr = [\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"], k = 2\n**Output:** \"a\"\n**Explanation:**\nThe only distinct strings in arr are \"d\" and \"a\".\n\"d\" appears 1^st, so it is the 1^st distinct string.\n\"a\" appears 2^nd, so it is the 2^nd distinct string.\nSince k == 2, \"a\" is returned.\n\n```\n\n**Example 2:**\n\n```\n\n**Input:** arr = [\"aaa\",\"aa\",\"a\"], k = 1\n**Output:** \"aaa\"\n**Explanation:**\nAll strings in arr are distinct, so the 1^st string \"aaa\" is returned.\n\n```\n\n**Example 3:**\n\n```\n\n**Input:** arr = [\"a\",\"b\",\"a\"], k = 3\n**Output:** \"\"\n**Explanation:**\nThe only distinct string is \"b\". Since there are fewer than 3 distinct strings, we return an empty string \"\".\n\n```\n\n \n\n**Constraints:**\n\n- `1 <= k <= arr.length <= 1000`\n\n- `1 <= arr[i].length <= 5`\n\n- `arr[i]` consists of lowercase English letters.",
+  "content_unavailable_reason": null,
+  "difficulty": "Easy",
+  "last_synced_at": "2027-01-02T06:31:25.660856+00:00",
+  "number": "2053",
+  "slug": "kth-distinct-string-in-an-array",
+  "submissions": [
+    {
+      "code_saved": true,
+      "id": "2229898503",
+      "lang": "python3",
+      "memory": "19.3 MB",
+      "runtime": "228 ms",
+      "status": "Accepted",
+      "timestamp": 1798862257
+    },
+    {
+      "code_saved": true,
+      "id": "2229898662",
+      "lang": "python3",
+      "memory": "19.7 MB",
+      "runtime": "230 ms",
+      "status": "Accepted",
+      "timestamp": 1798862277
+    }
+  ],
+  "title": "Kth Distinct String in an Array",
+  "topics": [
+    "Array",
+    "Hash Table",
+    "String",
+    "Counting"
+  ],
+  "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/"
+}
